@@ -1,0 +1,100 @@
+# Лицензия и права
+
+## ⚠️ ВАЖНОЕ ПРЕДУПРЕЖДЕНИЕ
+
+**Этот проект НЕ использует стандартную открытую лицензию (MIT, GPL, Apache и т.д.).**
+
+Причина: русификация содержит производные материалы от коммерческой игры **Koikatsu Party** (© ILLUSION / KOIKATSU PARTY) и использует инструменты с собственными лицензиями. Публикация под открытой лицензией может нарушать права правообладателей.
+
+---
+
+## 📋 Статус компонентов
+
+| Компонент | Правообладатель | Лицензия | Включён в релиз |
+|-----------|-----------------|----------|-----------------|
+| **Оригинальные игровые файлы** (.unity3d, .asset, .txt, скрипты) | **ILLUSION / KOIKATSU PARTY** | Проприетарная | **НЕТ** — только ссылки на игру |
+| **BetterRepack RX20** (сборка) | **ScrewThisNoise** | Своя политика | **НЕТ** — пользователь качает отдельно |
+| **BepInEx 5.4.22.0** | BepInEx Team | MIT | Входит в репак |
+| **XUnity.AutoTranslator 5.3.0** | XUnity Team | MIT | Входит в репак |
+| **XUnity.ResourceRedirector 2.1.0** | XUnity Team | MIT | Входит в репак |
+| **KK_TextResourceRedirector 1.4.4** | IllusionMods | MIT | Входит в репак |
+| **KK_Subtitles 2.3.2** | IllusionMods | MIT | Входит в репак |
+| **TranslationHelper 1.1.1.0** | IllusionMods | MIT | Входит в репак |
+| **TranslationCacheCleaner 0.6.0.3** | IllusionMods | MIT | Входит в репак |
+| **Random Name Provider 2.0.1** | IllusionMods | MIT | Входит в репак |
+| **Тексты перевода (перевод строк)** | Авторы проекта + комьюнити | См. ниже | **ДА** — основной контент релиза |
+| **Локализованные текстуры (309 PNG)** | Авторы проекта (перерисовка UI) | См. ниже | **ДА** |
+| **Скрипты аудита / валидации** | Авторы проекта | MIT | **ДА** (в репозитории) |
+| **Документация (.md)** | Авторы проекта | CC-BY-4.0 | **ДА** |
+
+---
+
+## 📝 Условия использования переводов и текстур
+
+### Разрешено:
+- Личное некоммерческое использование с легальной копией Koikatsu Party BetterRepack RX20
+- Распространение **только в составе этого репозитория / релизов** без изменений
+- Создание форков для собственных правок (не для публичного распространения без согласования)
+- Исправление ошибок и отправка Pull Request'ов в этот репозиторий
+
+### Запрещено:
+- Продажа русификации или включение в коммерческие сборки
+- Распространение отдельно от этого репозитория (на других сайтах, в других репаках, на Patreon и т.п.)
+- Удаление атрибуции авторов (CREDITS.md)
+- Использование переводов в других проектах без разрешения
+- Обход защиты игры / использование с пиратскими копиями
+
+### Атрибуция (обязательна при любом упоминании):
+> Русификация Koikatsu Party BetterRepack RX20 — проект KaikatsuTransliteRU.
+> Базовая игра: © ILLUSION / KOIKATSU PARTY.
+> Репак: ScrewThisNoise (RX20).
+> Инструменты: BepInEx, XUnity.AutoTranslator, IllusionMods plugins.
+
+---
+
+## 🛡 Правовая позиция проекта
+
+1. **Мы не распределяем игровые файлы** — только файлы перевода (текст + PNG), которые бесполезны без оригинальной игры.
+2. **Мы не модифицируем исполняемые файлы игры** — работа идёт через официальный мод-API (BepInEx + плагины).
+3. **Переводы созданы самостоятельно** — на основе знания языка, комьюнити-терминологии и анализа контекста. Прямого копирования чужих коммерческих переводов не производилось.
+4. **При претензиях правообладателей** — соответствующие файлы будут удалены из репозитория немедленно.
+
+---
+
+## 📄 Лицензия на код репозитория (скрипты, документация)
+
+Скрипты в `audit_koikatsu\temp\*.py`, `*.md` документы (README, FAQ, INSTALLATION, CHANGELOG, CONTRIBUTING, CREDITS) распространяются под **MIT License** (для кода) и **CC-BY-4.0** (для документации), если не указано иное.
+
+```
+MIT License
+
+Copyright (c) 2026 KaikatsuTransliteRU Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+## ❓ Вопросы по правам?
+
+Откройте Issue с шаблоном **Legal / Licensing Question** или напишите авторам проекта.
+
+---
+
+*Последнее обновление: 2026-12-22*

@@ -1,0 +1,93 @@
+# .gitignore для KaikatsuTransliteRU
+
+# === Игровые файлы и билды ===
+# Оригинальные файлы игры НЕ коммитим
+*.unity3d
+*.asset
+*.bundle
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# Папка игры
+**/Koikatsu*/
+**/BetterRepack*/
+**/BepInEx/
+**/Translation/ru/    # Устанавливается пользователем, не в репо
+
+# === Архивы и большие файлы ===
+*.zip
+*.zipmod
+*.7z
+*.rar
+*.tar.gz
+*.iso
+*.img
+
+# === Кэши и временные файлы ===
+*_cache*/
+*cache*/
+*.cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage/
+.tox/
+.mypy_cache/
+
+# === IDE и редакторы ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.lnk
+
+# === Логи ===
+*.log
+LogOutput.log
+BepInEx/LogOutput.log
+
+# === Проектные артефакты (не для публикации) ===
+# Промежуточные этапы аудита
+audit_koikatsu/temp/
+audit_koikatsu/dialogue_audit/
+audit_koikatsu/*.json
+audit_koikatsu/*.csv
+audit_koikatsu/*.tsv
+
+# Промежуточные сборки (оставляем только final)
+merged_translation/
+pass3_work/
+pass3_edited/
+pass3_edited_v2/
+release_candidate/
+release_candidate_rc2/
+release_candidate_rc2_fixed/
+
+# Исходные архивы переводов
+Translation.zip
+*.zip
+
+# === Релизные артефакты (только в GitHub Releases, не в git) ===
+github_release/release/*.zip
+github_release/release/*.7z
+github_release/release/*.sha256
+
+# === Python / инструменты ===
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# === OS ===
+ehthumbs.db
+Desktop.ini
