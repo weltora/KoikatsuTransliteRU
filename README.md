@@ -7,6 +7,11 @@
 ![Repack](https://img.shields.io/badge/repack-RX20-green)
 ![Status](https://img.shields.io/badge/status-Release-brightgreen)
 ![Language](https://img.shields.io/badge/language-Russian-red)
+![Release](https://img.shields.io/github/v/release/weltora/KoikatsuTransliteRU?label=latest%20release)
+![Downloads](https://img.shields.io/github/downloads/weltora/KoikatsuTransliteRU/total)
+
+[![Download v2.0.0](https://img.shields.io/badge/Download-v2.0.0-brightgreen?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.0.0)
+[![Release Page](https://img.shields.io/badge/Release-Page-blue?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.0.0)
 
 ---
 
