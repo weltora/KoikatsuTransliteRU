@@ -2,7 +2,7 @@
 
 Полная русификация интерфейса, диалогов, подсказок и системных сообщений для Koikatsu Party (BetterRepack RX20).
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue)
+![Version](https://img.shields.io/badge/version-2.1.0-blue)
 ![Game](https://img.shields.io/badge/game-Koikatsu%20Party-orange)
 ![Repack](https://img.shields.io/badge/repack-RX20-green)
 ![Status](https://img.shields.io/badge/status-Release-brightgreen)
@@ -10,8 +10,8 @@
 ![Release](https://img.shields.io/github/v/release/weltora/KoikatsuTransliteRU?label=latest%20release)
 ![Downloads](https://img.shields.io/github/downloads/weltora/KoikatsuTransliteRU/total)
 
-[![Download v2.0.0](https://img.shields.io/badge/Download-v2.0.0-brightgreen?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.0.0)
-[![Release Page](https://img.shields.io/badge/Release-Page-blue?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.0.0)
+[![Download v2.1.0](https://img.shields.io/badge/Download-v2.1.0-brightgreen?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.1.0)
+[![Release Page](https://img.shields.io/badge/Release-Page-blue?logo=github)](https://github.com/weltora/KoikatsuTransliteRU/releases/tag/v2.1.0)
 
 ---
 
@@ -125,7 +125,7 @@
 - BepInEx 5.4.22.0 + плагины из состава репака (не обновляйте их!)
 
 ### Быстрая установка
-1. Скачайте архив `Koikatsu_RU_RX20_v2.0.0.zip` из [Releases](../../releases)
+1. Скачайте архив `Koikatsu_RU_RX20_v2.1.0.zip` из [Releases](../../releases)
 2. Распакуйте папку `ru` в:
    ```
    [ПАПКА_ИГРЫ]\BepInEx\Translation\
@@ -138,15 +138,17 @@
 
 ---
 
-## ⚠️ Известные ограничения
+## ⚠️ Известные ограничения (v2.1.0)
 
 | Ограничение | Описание |
 |-------------|----------|
-| **Начальная сцена (отдельные реплики)** | В отдельных репликах учитель обращается к главному герою-мужчине в женском грамматическом роде. Ошибка обнаружена при игровом тестировании. Исправление запланировано для следующего обновления. Перевод **не является полностью проверенным в игре**. |
-| **Non-H-voice гендер** | ~70 строк в adv/scenario/communication с потенциально некорректным родом — требуют ручного контекстного разбора |
-| **1 пустая строка** | `adv/scenario/c-9/00/5` ключ `が……。` — оригинал без перевода |
+| **1 пустая строка** | `adv/scenario/c-9/00/5` ключ `が……。` — оригинал без перевода (контекста недостаточно) |
 | **CJK вкрапления** | 39 строк / 118 символов — кандзи-уроки, каомодзи, катакана-иностранцы, пометки переводчика (осознанно оставлены) |
 | **InitSetting.exe** | Требует ручного выбора языка при первой установке |
+
+> ✅ **Исправлено в v2.1.0:**
+> - Начальная сцена: реплики учителя к главному герою исправлены на мужской род
+> - Non-H-voice гендер: исправлено ~165 строк в adv/scenario/communication (обращения к МЧ на мужской род)
 
 ---
 

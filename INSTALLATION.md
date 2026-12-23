@@ -35,7 +35,7 @@
 
 ### Способ 1: Через архив (рекомендуется)
 
-1. **Скачайте** последний релиз: `Koikatsu_RU_RX20_v2.0.0.zip` из [Releases](../../releases/latest)
+1. **Скачайте** последний релиз: `Koikatsu_RU_RX20_v2.1.0.zip` из [Releases](../../releases/latest)
 2. **Распакуйте** архив (7-Zip, WinRAR, встроенный в Windows)
 3. **Перейдите** в папку игры:
    ```
@@ -60,7 +60,7 @@ REM 2. Очистка целевой папки
 rmdir /s /q "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru"
 
 REM 3. Копирование новой версии
-xcopy /E /I /H /K /Y "D:\Path\To\Extracted\Koikatsu_RU_RX20_v2.0.0\ru" "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru"
+xcopy /E /I /H /K /Y "D:\Path\To\Extracted\Koikatsu_RU_RX20_v2.1.0\ru" "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru"
 ```
 
 ---
@@ -128,10 +128,10 @@ dir "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru\Textu
 dir "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\backup\ru_backup_XXX\Texture\*.png" /b | find /c /v ""
 ```
 
-Ожидаемые значения для v2.0.0:
+Ожидаемые значения для v2.1.0:
 - **translation.txt**: 14 281
 - **PNG**: 309
-- **Text файлы**: 29
+- **Text файлы**: 37
 
 ---
 
@@ -164,7 +164,7 @@ REM 3. Запуск InitSetting.exe и выбор English / Japanese
 
 Если русификация сломала игру или вы хотите вернуть заводской перевод:
 
-### Вариант 1: Из бэкапа (если делали перед установкой)
+### Вариант 1: Из бэкапа (если делали перед установкой v2.1.0)
 ```cmd
 rmdir /s /q "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru"
 robocopy "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\backup\ru_RC2_PreInstall" "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru" /E
@@ -238,7 +238,7 @@ REM Ожидается: 309
 
 REM Text файлы
 dir /s /b "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru\Text\*.txt" | find /c /v ""
-REM Ожидается: 29 (37 файлов, некоторые пустые)
+REM Ожидается: 37
 
 REM Проверка плейсхолдеров (пример)
 findstr /r "\[Pあだ名\]" "D:\[ScrewThisNoise] Koikatsu BetterRepack RX20\BepInEx\Translation\ru\RedirectedResources\assets\abdata\adv\scenario\c12\00\89\translation.txt"
